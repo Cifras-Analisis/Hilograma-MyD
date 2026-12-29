@@ -2,6 +2,8 @@
 
 **Convierte una imagen en un hilograma (string art): clavos, hilo y números, 100 % en tu dispositivo.**
 
+**Usar en línea:** https://cifras-analisis.github.io/Hilograma-MyD/ · **Página de la app:** https://cifras-analisis.github.io/Hilograma-MyD/acerca/ · [English](https://cifras-analisis.github.io/Hilograma-MyD/acerca/en/)
+
 [English below](#english)
 
 Hilograma MyD es una aplicación web instalable (PWA) que funciona en computador y en celular, sin
